@@ -289,3 +289,4 @@ const box = document.getElementsByClassName("box");
 box.addEventListener("animationstart", (e) => {
   console.log("Animatsiya boshlandi!");
 });
+// hi
