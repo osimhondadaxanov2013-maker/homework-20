@@ -7,72 +7,59 @@
     <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
-    <!-- MOUSE -->
-    <h2>Mouse Events</h2>
-    <button id="btn-click">Click</button><br />
-    <button id="btn-dblclick">Double Click</button><br />
-    <button id="btn-mousedown">Mouse Down</button><br />
-    <button id="btn-mouseup">Mouse Up</button><br />
-    <button id="btn-mousemove">Mouse Move</button><br />
-    <button id="btn-mouseenter">Mouse Enter</button><br />
-    <button id="btn-mouseleave">Mouse Leave</button><br />
-    <button id="btn-mouseover">Mouse Over</button><br />
-    <button id="btn-mouseout">Mouse Out</button><br />
-    <button id="btn-contextmenu">Context Menu</button><br />
-
-    <!-- KEYBOARD -->
+    <!-- mouse -->
+    <button id="click">Click</button><br />
+    <button id="dblclick">Double Click</button><br />
+    <button id="mouseDown">Mouse Down</button><br />
+    <button id="mouseUp">Mouse Up</button><br />
+    <button id="mouseMove">Mouse Move</button><br />
+    <button id="mouseEnter">Mouse Enter</button><br />
+    <button id="mouseLeave">Mouse Leave</button><br />
+    <button id="mouseOver">Mouse Over</button><br />
+    <button id="mouseOut">Mouse Out</button><br />
+    <button id="contextMenu">Context Menu</button><br />
+    <!-- Keyboard -->
     <h2>Keyboard</h2>
-    <input type="text" id="kb-keydown" placeholder="keydown" /><br /><br />
-    <input type="text" id="kb-keyup" placeholder="keyup" />
-
-    <!-- FORM -->
+    <input type="text" id="inp" /><br /><br />
+    <input type="text" id="inp2" />
+    <!-- Form -->
     <h2>Form</h2>
-    <form id="frm-submit">
-      <input type="text" id="frm-name" placeholder="Ism" />
-      <button type="submit">Send</button>
+    <form id="form">
+      <input type="text" id="name" />
+      <button>Send</button>
     </form>
     <br />
+    <input type="text" id="inp3" /><br /><br />
+    <input type="text" id="inp4" /><br /><br />
+    <input type="text" id="inp5" /><br /><br />
+    <input type="text" id="inp6" /><br /><br />
+    <form id="form2">
+      <input type="text" />
 
-    <input type="text" id="frm-input" placeholder="input event" /><br /><br />
-    <input type="text" id="frm-change" placeholder="change event" /><br /><br />
-    <input type="text" id="frm-focus" placeholder="focus event" /><br /><br />
-    <input type="text" id="frm-blur" placeholder="blur event" /><br /><br />
-
-    <form id="frm-reset">
-      <input type="text" placeholder="biror narsa yozing" />
       <button type="reset">Reset</button>
     </form>
     <br />
-
-    <!-- MASHQ -->
-    <form id="frm-mashq">
-      <h1 id="mashq-title"></h1>
-      <input type="text" placeholder="ism" id="mashq-ism" />
-      <button type="submit">Send</button>
+    <!-- mashq -->
+    <form id="form3">
+      <h1 id="title"></h1>
+      <input type="text" placeholder="ism" id="ism" />
+      <button id="btn">Send</button>
     </form>
 
-    <!-- WINDOW -->
-    <h2>Window</h2>
-    <h1 id="win-title">Loading...</h1>
+    <!-- Window -->
+    <h1 id="title2">Loading...</h1>
+    <!-- Clipboard -->
+    <p id="text">Salom Osimxon</p>
+    <input type="text" id="input" />
+    <input type="text" id="inpt" />
 
-    <!-- CLIPBOARD -->
-    <h2>Clipboard</h2>
-    <p id="clip-text">Salom Osimxon</p>
-    <input type="text" id="clip-cut" placeholder="cut event" />
-    <input type="text" id="clip-paste" placeholder="paste — bu yerga joylash" />
-
-    <!-- DRAG -->
-    <h2>Drag & Drop</h2>
-    <div id="drag-item" draggable="true">Meni sudra</div>
+    <!-- Drag -->
+    <div id="box2" draggable="true">Meni sudra</div>
     <br /><br />
-    <div id="drag-dropzone">Bu yerga tashla</div>
+    <div id="dropzone">Bu yerga tashla</div>
 
-    <!-- ANIMATION -->
-    <h2>Animation</h2>
-    <div class="anim-box" id="anim-box"></div>
-    <button id="anim-start-btn">Boshlash</button>
-    <button id="anim-stop-btn">To'xtatish</button>
-
+    <!-- Animation -->
+      <div class="box"></div>
     <script src="./js/app.js"></script>
   </body>
 </html>
