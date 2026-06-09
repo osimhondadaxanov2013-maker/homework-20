@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@keyframes spin-scale {
+  0% {
+    transform: rotate(0deg) scale(1);
+    background: purple;
+  }
+  50% {
+    transform: rotate(180deg) scale(1.5);
+    background: cyan;
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+    background: purple;
+  }
+}
+
+.anim-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  background: purple;
+}
+
+.do-anim {
+  animation: spin-scale 1s ease infinite;
+}
